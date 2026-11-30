@@ -1,23 +1,21 @@
 ---
-title: Download VoiceVault
+title: HR-18 by Paperweight Studio
 ---
 
-# Download VoiceVault
+# HR-18
 
-## macOS
+by Paperweight Studio
 
-[Download VoiceVault for Apple silicon (.dmg)](https://github.com/workwithshabd/voicevault-downloads/releases/latest/download/VoiceVault-macOS-arm64.dmg)
+## Download HR-18 1.0.6
 
-Open the disk image and drag VoiceVault into Applications.
+- [Android APK](https://github.com/workwithshabd/voicevault-downloads/releases/latest/download/HR-18-Android.apk)
+- [Apple silicon Mac DMG](https://github.com/workwithshabd/voicevault-downloads/releases/latest/download/HR-18-macOS-arm64.dmg)
+- [Apple silicon Mac ZIP](https://github.com/workwithshabd/voicevault-downloads/releases/latest/download/HR-18-macOS-arm64.zip)
 
-## Android
+On Android, open the APK and confirm installation. On Mac, open the disk image and drag HR-18 into Applications.
 
-[Download VoiceVault for Android (.apk)](https://github.com/workwithshabd/voicevault-downloads/releases/latest/download/VoiceVault-Android.apk)
+## In-app updates
 
-Open the downloaded file and confirm installation in Android.
+Open **Settings → App Updates → Check for Updates** in version 1.0.5 or later. Your recordings stay in your existing library when you update.
 
-## App updates
-
-Starting with version 1.0.5, open **Settings → App Updates → Check for Updates**. VoiceVault downloads new versions from inside the app.
-
-[Release notes and downloads](https://github.com/workwithshabd/voicevault-downloads/releases/latest)
+[Release notes](https://github.com/workwithshabd/voicevault-downloads/releases/latest)
